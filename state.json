@@ -2521,16 +2521,6 @@
    "url": "https://aupp.instructure.com/calendar?event_id=29242&include_contexts=account_1"
   },
   {
-   "id": "AUPP:assignment:79081",
-   "plannable_id": "79081",
-   "account": "AUPP",
-   "category": "assignment",
-   "title": "Final Project",
-   "course": "COSC 121 002 - Computer Science A",
-   "due_at": "2026-12-03T04:45:00Z",
-   "url": "https://aupp.instructure.com/courses/5016/assignments/79081"
-  },
-  {
    "id": "AUPP:event:29243",
    "plannable_id": "29243",
    "account": "AUPP",
@@ -2574,7 +2564,7 @@
    "url": "https://aupp.instructure.com/calendar?event_id=29245&include_contexts=account_1"
   }
  ],
- "last_poll_at": "2026-11-29T06:30:42.436161+00:00",
+ "last_poll_at": "2026-11-29T07:00:48.655849+00:00",
  "last_alert_at": "2026-11-29T03:30:38.790897+00:00",
  "menu_version": 2
 }
