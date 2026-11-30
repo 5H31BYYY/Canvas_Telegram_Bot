@@ -2490,7 +2490,8 @@
   "rem:AUPP:assignment:79878:2026-11-28T16:59:59Z:180m": "2026-11-28T14:00:45.416863+00:00",
   "rem:AUPP:assignment:79878:2026-11-28T16:59:59Z:60m": "2026-11-28T16:00:41.436772+00:00",
   "rem:AUPP:event:29239:2026-11-30T01:00:00Z:30m": "2026-11-30T00:30:37.230015+00:00",
-  "rem:AUPP:event:29239:2026-11-30T01:00:00Z:15m": "2026-11-30T00:45:28.138644+00:00"
+  "rem:AUPP:event:29239:2026-11-30T01:00:00Z:15m": "2026-11-30T00:45:28.138644+00:00",
+  "rem:AUPP:assignment:80185:2026-11-30T08:30:00Z:180m": "2026-11-30T07:15:31.442906+00:00"
  },
  "upcoming": [
   {
@@ -2503,6 +2504,16 @@
    "starts_at": "2026-11-30T01:00:00Z",
    "ends_at": "2026-11-30T16:59:59Z",
    "url": "https://aupp.instructure.com/calendar?event_id=29239&include_contexts=account_1"
+  },
+  {
+   "id": "AUPP:assignment:80185",
+   "plannable_id": "80185",
+   "account": "AUPP",
+   "category": "assignment",
+   "title": "ITM 340 001 - Quiz 30/11/2026- Requires Respondus LockDown Browser",
+   "course": "ITM 340 001 - Maths for Computing",
+   "due_at": "2026-11-30T08:30:00Z",
+   "url": "https://aupp.instructure.com/courses/5072/assignments/80185"
   },
   {
    "id": "AUPP:event:29240",
@@ -2591,7 +2602,7 @@
    "url": "https://aupp.instructure.com/calendar?event_id=29245&include_contexts=account_1"
   }
  ],
- "last_poll_at": "2026-11-30T07:00:42.565852+00:00",
- "last_alert_at": "2026-11-30T07:00:42.565852+00:00",
+ "last_poll_at": "2026-11-30T07:15:31.442906+00:00",
+ "last_alert_at": "2026-11-30T07:15:31.442906+00:00",
  "menu_version": 2
 }
