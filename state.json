@@ -2560,16 +2560,6 @@
    "url": "https://aupp.instructure.com/courses/5013/assignments/79508"
   },
   {
-   "id": "AUPP:assignment:80115",
-   "plannable_id": "80115",
-   "account": "AUPP",
-   "category": "assignment",
-   "title": "Final Exam Project: Presentation & Live Demo",
-   "course": "ITM 201 001 - Java Programming I",
-   "due_at": "2026-12-04T16:59:59Z",
-   "url": "https://aupp.instructure.com/courses/5070/assignments/80115"
-  },
-  {
    "id": "AUPP:event:29244",
    "plannable_id": "29244",
    "account": "AUPP",
@@ -2592,7 +2582,7 @@
    "url": "https://aupp.instructure.com/calendar?event_id=29245&include_contexts=account_1"
   }
  ],
- "last_poll_at": "2026-12-01T04:30:38.054940+00:00",
+ "last_poll_at": "2026-12-01T05:00:52.278459+00:00",
  "last_alert_at": "2026-12-01T04:30:38.054940+00:00",
  "menu_version": 2
 }
