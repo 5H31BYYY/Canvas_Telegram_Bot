@@ -904,13 +904,13 @@
    }
   },
   "AUPP:asn:77448": {
-   "t": "2026-11-23T12:30:37.320318+00:00",
+   "t": "2026-12-02T09:00:50.928045+00:00",
    "v": {
     "name": "Assignment 02/09/2026",
     "due_at": "2026-09-03T16:59:59Z",
     "points_possible": 50.0,
     "unlock_at": null,
-    "lock_at": null,
+    "lock_at": "2026-12-04T16:59:59Z",
     "desc": "f208be50ba74"
    }
   },
@@ -926,24 +926,24 @@
    }
   },
   "AUPP:asn:77936": {
-   "t": "2026-11-23T12:30:37.320318+00:00",
+   "t": "2026-12-02T09:00:50.928045+00:00",
    "v": {
     "name": "Assignment 21/09/2026",
     "due_at": "2026-09-25T16:59:59Z",
     "points_possible": 50.0,
     "unlock_at": null,
-    "lock_at": null,
+    "lock_at": "2026-12-04T16:59:59Z",
     "desc": "f92c662878ab"
    }
   },
   "AUPP:asn:78196": {
-   "t": "2026-11-23T12:30:37.320318+00:00",
+   "t": "2026-12-02T09:00:50.928045+00:00",
    "v": {
     "name": "Assignment 28/09/2026",
     "due_at": "2026-10-04T16:59:59Z",
     "points_possible": 50.0,
     "unlock_at": null,
-    "lock_at": null,
+    "lock_at": "2026-12-04T16:59:59Z",
     "desc": "262e1b2dc7cd"
    }
   },
@@ -959,13 +959,13 @@
    }
   },
   "AUPP:asn:78965": {
-   "t": "2026-11-23T12:30:37.320318+00:00",
+   "t": "2026-12-02T09:00:50.928045+00:00",
    "v": {
     "name": "Assignment 19/10/2026",
     "due_at": "2026-10-25T16:59:59Z",
     "points_possible": 50.0,
     "unlock_at": null,
-    "lock_at": null,
+    "lock_at": "2026-12-04T16:59:59Z",
     "desc": "f73723c9a17d"
    }
   },
@@ -1912,13 +1912,13 @@
    }
   },
   "AUPP:asn:79244": {
-   "t": "2026-11-25T11:15:38.113811+00:00",
+   "t": "2026-12-02T09:00:50.928045+00:00",
    "v": {
     "name": "Assignment 26/10/2026",
     "due_at": "2026-11-02T16:59:59Z",
     "points_possible": 50.0,
     "unlock_at": null,
-    "lock_at": null,
+    "lock_at": "2026-12-04T16:59:59Z",
     "desc": "3caa53720b76"
    }
   },
@@ -2575,7 +2575,7 @@
    "url": "https://aupp.instructure.com/calendar?event_id=29245&include_contexts=account_1"
   }
  ],
- "last_poll_at": "2026-12-02T08:30:38.559988+00:00",
- "last_alert_at": "2026-12-02T00:45:29.358960+00:00",
+ "last_poll_at": "2026-12-02T09:00:50.928045+00:00",
+ "last_alert_at": "2026-12-02T09:00:50.928045+00:00",
  "menu_version": 2
 }
