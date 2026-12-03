@@ -2536,16 +2536,6 @@
    "url": "https://aupp.instructure.com/calendar?event_id=29243&include_contexts=account_1"
   },
   {
-   "id": "AUPP:assignment:79508",
-   "plannable_id": "79508",
-   "account": "AUPP",
-   "category": "assignment",
-   "title": "Final Project ",
-   "course": "COSC 111 003 - Computer Science Survey",
-   "due_at": "2026-12-04T16:59:59Z",
-   "url": "https://aupp.instructure.com/courses/5013/assignments/79508"
-  },
-  {
    "id": "AUPP:event:29244",
    "plannable_id": "29244",
    "account": "AUPP",
@@ -2568,7 +2558,7 @@
    "url": "https://aupp.instructure.com/calendar?event_id=29245&include_contexts=account_1"
   }
  ],
- "last_poll_at": "2026-12-03T08:30:38.565950+00:00",
+ "last_poll_at": "2026-12-03T15:45:31.169956+00:00",
  "last_alert_at": "2026-12-03T05:00:43.922904+00:00",
  "menu_version": 2
 }
