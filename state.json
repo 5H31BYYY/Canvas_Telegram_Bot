@@ -2518,17 +2518,6 @@
  },
  "upcoming": [
   {
-   "id": "AUPP:event:29244",
-   "plannable_id": "29244",
-   "account": "AUPP",
-   "category": "event",
-   "title": "Course Evaluation Open",
-   "course": "American University of Phnom Penh",
-   "starts_at": "2026-12-05T01:00:00Z",
-   "ends_at": "2026-12-05T16:59:59Z",
-   "url": "https://aupp.instructure.com/calendar?event_id=29244&include_contexts=account_1"
-  },
-  {
    "id": "AUPP:event:29245",
    "plannable_id": "29245",
    "account": "AUPP",
@@ -2540,7 +2529,7 @@
    "url": "https://aupp.instructure.com/calendar?event_id=29245&include_contexts=account_1"
   }
  ],
- "last_poll_at": "2026-12-05T10:00:40.847514+00:00",
+ "last_poll_at": "2026-12-05T17:00:41.054920+00:00",
  "last_alert_at": "2026-12-05T00:45:25.405622+00:00",
  "menu_version": 2
 }
