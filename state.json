@@ -395,7 +395,8 @@
   "AUPP:Submission:3625919:2026-12-01T08:03:27Z": "2026-12-01T08:15:30.627248+00:00",
   "AUPP:Submission:3632667:2026-12-02T09:14:47Z": "2026-12-02T09:15:33.170167+00:00",
   "AUPP:Submission:3379946:2026-12-03T04:51:36Z": "2026-12-03T05:00:43.922904+00:00",
-  "AUPP:Submission:3643932:2026-12-06T11:41:59Z": "2026-12-06T11:45:29.104339+00:00"
+  "AUPP:Submission:3643932:2026-12-06T11:41:59Z": "2026-12-06T11:45:29.104339+00:00",
+  "AUPP:Submission:3645063:2026-12-06T14:49:51Z": "2026-12-06T15:00:43.525107+00:00"
  },
  "initialized": [
   "AUPP",
@@ -841,11 +842,11 @@
    }
   },
   "AUPP:asn:79228": {
-   "t": "2026-11-23T12:30:37.320318+00:00",
+   "t": "2026-12-06T15:00:43.525107+00:00",
    "v": {
     "name": "Lab 8: Linear Regression",
     "due_at": "2026-10-31T16:59:59Z",
-    "points_possible": 2.0,
+    "points_possible": 3.0,
     "unlock_at": "2026-10-24T17:00:00Z",
     "lock_at": "2026-11-01T16:59:59Z",
     "desc": "da39a3ee5e6b"
@@ -2137,11 +2138,11 @@
    }
   },
   "AUPP:asn:79776": {
-   "t": "2026-11-11T08:08:21.470249+00:00",
+   "t": "2026-12-06T15:00:43.525107+00:00",
    "v": {
     "name": "Lab 9: Logistic Regression",
     "due_at": "2026-11-11T16:59:59Z",
-    "points_possible": 2.0,
+    "points_possible": 3.0,
     "unlock_at": null,
     "lock_at": null,
     "desc": "da39a3ee5e6b"
@@ -2159,11 +2160,11 @@
    }
   },
   "AUPP:asn:79783": {
-   "t": "2026-11-11T08:08:21.470249+00:00",
+   "t": "2026-12-06T15:00:43.525107+00:00",
    "v": {
     "name": "Lab 10: Model Refinement",
     "due_at": "2026-11-14T16:59:59Z",
-    "points_possible": 2.0,
+    "points_possible": 3.0,
     "unlock_at": null,
     "lock_at": null,
     "desc": "da39a3ee5e6b"
@@ -2532,7 +2533,7 @@
    "url": "https://aupp.instructure.com/calendar?event_id=29245&include_contexts=account_1"
   }
  ],
- "last_poll_at": "2026-12-06T11:45:29.104339+00:00",
- "last_alert_at": "2026-12-06T11:45:29.104339+00:00",
+ "last_poll_at": "2026-12-06T15:00:43.525107+00:00",
+ "last_alert_at": "2026-12-06T15:00:43.525107+00:00",
  "menu_version": 2
 }
