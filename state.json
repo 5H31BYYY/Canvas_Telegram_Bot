@@ -2530,20 +2530,8 @@
   "rem:AUPP:event:29245:2026-12-06T01:00:00Z:30m": "2026-12-06T00:30:34.233523+00:00",
   "rem:AUPP:event:29245:2026-12-06T01:00:00Z:15m": "2026-12-06T00:45:30.561966+00:00"
  },
- "upcoming": [
-  {
-   "id": "AUPP:event:29245",
-   "plannable_id": "29245",
-   "account": "AUPP",
-   "category": "event",
-   "title": "Course Evaluation Open",
-   "course": "American University of Phnom Penh",
-   "starts_at": "2026-12-06T01:00:00Z",
-   "ends_at": "2026-12-06T16:59:59Z",
-   "url": "https://aupp.instructure.com/calendar?event_id=29245&include_contexts=account_1"
-  }
- ],
- "last_poll_at": "2026-12-06T16:45:31.832870+00:00",
+ "upcoming": [],
+ "last_poll_at": "2026-12-06T17:00:44.895580+00:00",
  "last_alert_at": "2026-12-06T16:45:31.832870+00:00",
  "menu_version": 2
 }
